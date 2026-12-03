@@ -1,0 +1,744 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shraddha Shukla| Portfolio</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+:root {
+    --green: #176b50;
+    --dark: #101e18;
+    --light: #f1f6f3;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: white;
+    color: #17231f;
+    line-height: 1.7;
+}
+
+header {
+    background: white;
+    padding: 18px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 8px #ddd;
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: bold;
+}
+
+nav {
+    display: flex;
+    gap: 23px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #17231f;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: var(--green);
+}
+
+.menu {
+    display: none;
+    border: none;
+    background: none;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+section {
+    padding: 75px 7%;
+}
+
+.title {
+    font-size: 40px;
+    margin-bottom: 28px;
+}
+
+/* HOME SECTION */
+
+.home {
+    background: var(--light);
+    min-height: 570px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.home-content {
+    max-width: 650px;
+}
+
+.home h1 {
+    font-size: 55px;
+    line-height: 1.2;
+    margin: 15px 0;
+}
+
+.home h3 {
+    color: var(--green);
+    font-size: 24px;
+}
+
+.home p {
+    font-size: 19px;
+    color: #555;
+    margin-top: 15px;
+}
+
+/* PROFILE PHOTO */
+
+.profile {
+    width: 285px;
+    height: 355px;
+    object-fit: cover;
+    object-position: center top;
+    border: 5px solid white;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px #aaa;
+    flex-shrink: 0;
+}
+
+.btn {
+    display: inline-block;
+    background: var(--green);
+    color: white;
+    padding: 13px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    margin: 22px 10px 0 0;
+    font-weight: bold;
+    transition: .3s;
+}
+
+.btn:hover {
+    background: #0c4935;
+    transform: translateY(-3px);
+}
+
+/* ABOUT */
+
+.about {
+    background: white;
+}
+
+.about p {
+    font-size: 19px;
+    color: #555;
+}
+
+/* SKILLS */
+
+.skills {
+    background: var(--light);
+}
+
+.skill-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.skill-card {
+    background: white;
+    padding: 30px 20px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 3px 12px #00000012;
+    transition: .3s;
+}
+
+.skill-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 20px #00000020;
+}
+
+.skill-card img {
+    width: 75px;
+    height: 75px;
+    object-fit: contain;
+    margin-bottom: 12px;
+}
+
+.skill-card h3 {
+    font-size: 21px;
+    color: #17231f;
+}
+
+/* TOOLS */
+
+.tools {
+    background: white;
+}
+
+.tools-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.tool-card {
+    background: #f3f7f5;
+    padding: 30px 20px;
+    border-radius: 10px;
+    text-align: center;
+    border: 1px solid #e1e9e4;
+    transition: .3s;
+}
+
+.tool-card:hover {
+    transform: translateY(-6px);
+    border-color: var(--green);
+}
+
+.tool-card img {
+    width: 75px;
+    height: 75px;
+    object-fit: contain;
+    margin-bottom: 12px;
+}
+
+.tool-card h3 {
+    font-size: 21px;
+    color: #17231f;
+}
+
+/* PROJECTS */
+
+.projects {
+    background: var(--light);
+}
+
+.project-container {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 28px;
+    margin-top: 30px;
+}
+
+.project-card {
+    background: var(--dark);
+    color: white;
+    padding: 55px 45px;
+    min-height: 270px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-decoration: none;
+    transition: .3s;
+}
+
+.project-card:hover {
+    background: #1b382b;
+    transform: translateY(-5px);
+}
+
+.project-card h3 {
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.project-card p {
+    font-size: 19px;
+    color: #e0e9e3;
+}
+
+.project-card span {
+    display: inline-block;
+    width: fit-content;
+    margin-top: 25px;
+    padding-bottom: 5px;
+    border-bottom: 3px solid white;
+    font-size: 20px;
+    font-weight: bold;
+    color: white;
+}
+
+/* EDUCATION */
+
+.education {
+    background: white;
+}
+
+.education p {
+    font-size: 20px;
+    margin: 12px 0;
+}
+
+/* CONTACT */
+
+.contact {
+    background: var(--light);
+}
+
+.contact p {
+    font-size: 19px;
+    margin: 15px 0;
+    overflow-wrap: anywhere;
+}
+
+.contact a:not(.email-btn) {
+    color: var(--green);
+    font-weight: bold;
+}
+
+/* EMAIL BUTTON */
+
+.email-btn {
+    display: inline-block;
+    background: #176b50;
+    color: white !important;
+    padding: 15px 35px;
+    border-radius: 7px;
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: bold;
+    margin-top: 25px;
+    box-shadow: 0 5px 15px #176b5040;
+    transition: .3s;
+}
+
+.email-btn:hover {
+    background: #0c4935;
+    transform: translateY(-4px);
+}
+
+/* FOOTER */
+
+footer {
+    background: #1b2a24;
+    color: white;
+    text-align: center;
+    padding: 35px;
+    font-size: 17px;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 750px) {
+
+    header {
+        padding: 18px 5%;
+    }
+
+    .menu {
+        display: block;
+    }
+
+    nav {
+        display: none;
+        position: absolute;
+        top: 70px;
+        left: 0;
+        width: 100%;
+        background: white;
+        padding: 20px;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav.active {
+        display: flex;
+    }
+
+    section {
+        padding: 60px 7%;
+    }
+
+    .home {
+        flex-direction: column-reverse;
+        align-items: center;
+        text-align: center;
+    }
+
+    .profile {
+        width: 230px;
+        height: 290px;
+    }
+
+    .home h1 {
+        font-size: 40px;
+    }
+
+    .home h3 {
+        font-size: 21px;
+    }
+
+    .skill-container,
+    .tools-container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+    }
+
+    .skill-card,
+    .tool-card {
+        padding: 22px 10px;
+    }
+
+    .skill-card img,
+    .tool-card img {
+        width: 60px;
+        height: 60px;
+    }
+
+    .skill-card h3,
+    .tool-card h3 {
+        font-size: 17px;
+    }
+
+    .project-card {
+        padding: 40px 25px;
+        min-height: 300px;
+    }
+
+    .project-card h3 {
+        font-size: 26px;
+    }
+
+    .project-card p {
+        font-size: 17px;
+    }
+
+    .title {
+        font-size: 34px;
+    }
+}
+
+@media (max-width: 420px) {
+    .home h1 {
+        font-size: 34px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<header>
+    <div class="logo">Shraddha Shukla</div>
+
+    <button class="menu" onclick="toggleMenu()">☰</button>
+
+    <nav id="navbar">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#tools">Tools</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<!-- HOME -->
+
+<section class="home" id="home">
+
+    <div class="home-content">
+
+        <h3>Hello, Welcome to My Portfolio</h3>
+
+        <h1>Hi, I'm Shraddha Shukla</h1>
+
+        <h3>Computer Science Engineering Student</h3>
+
+        <p>
+            I am passionate about programming, web development
+            and technology. I enjoy learning new skills,
+            exploring technologies and building creative projects.
+        </p>
+
+        <a href="#projects" class="btn">Explore Projects</a>
+
+        <a href="#contact" class="btn">Contact Me</a>
+
+    </div>
+
+    <!-- PROFILE PHOTO EMBEDDED DIRECTLY IN CODE -->
+
+    <img
+        src="images/shraddha.jpg.jpeg"
+        class="profile"
+        alt="Shraddha Shukla">
+
+</section>
+
+<!-- ABOUT -->
+
+<section class="about" id="about">
+
+    <h2 class="title">About Me</h2>
+
+    <p>
+        Hello! I'm Shraddha Shukla, a second-year Computer Science
+        Engineering student at SR Group of Institutions.
+
+        I am interested in programming, web development
+        and technology. I enjoy creating practical projects
+        and exploring new technologies.
+
+        My goal is to continuously improve my technical
+        skills and become a skilled software developer.
+    </p>
+
+</section>
+
+<!-- SKILLS -->
+
+<section class="skills" id="skills">
+
+    <h2 class="title">My Skills</h2>
+
+    <div class="skill-container">
+
+        <div class="skill-card">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" alt="C Logo">
+            <h3>C Programming</h3>
+        </div>
+
+        <div class="skill-card">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python Logo">
+            <h3>Python</h3>
+        </div>
+
+        <div class="skill-card">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML Logo">
+            <h3>HTML5</h3>
+        </div>
+
+        <div class="skill-card">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS Logo">
+            <h3>CSS3</h3>
+        </div>
+
+        <div class="skill-card">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript Logo">
+            <h3>JavaScript</h3>
+        </div>
+
+    </div>
+</section>
+
+<!-- TOOLS -->
+
+<section class="tools" id="tools">
+
+    <h2 class="title">Tools I Use</h2>
+
+    <div class="tools-container">
+
+        <div class="tool-card">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" alt="VS Code Logo">
+            <h3>VS Code</h3>
+        </div>
+
+        <div class="tool-card">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git Logo">
+            <h3>Git</h3>
+        </div>
+
+        <div class="tool-card">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="GitHub Logo">
+            <h3>GitHub</h3>
+        </div>
+
+    </div>
+</section>
+
+<!-- PROJECTS -->
+
+<section class="projects" id="projects">
+
+    <h2 class="title">My Projects</h2>
+
+    <p style="font-size:19px;color:#555;">
+        Here are my live projects. Click any project card
+        to directly open its website.
+    </p>
+
+    <div class="project-container">
+
+        <a class="project-card"
+           href="https://rock-paper-scissor-00900.netlify.app/"
+           target="_blank" rel="noopener noreferrer">
+
+            <h3>Rock Paper Scissors</h3>
+
+            <p>
+                An interactive Rock Paper Scissors game.
+                Play against the computer and enjoy
+                the gaming experience.
+            </p>
+
+            <span>View Live Project ↗</span>
+        </a>
+
+        <a class="project-card"
+           href="https://tci-tac-toe-00900.netlify.app/"
+           target="_blank" rel="noopener noreferrer">
+
+            <h3>Tic Tac Toe</h3>
+
+            <p>
+                A classic Tic Tac Toe game with an interactive
+                game board and an enjoyable playing experience.
+            </p>
+
+            <span>View Live Project ↗</span>
+        </a>
+
+        <a class="project-card"
+           href="https://calculator-00900.netlify.app/"
+           target="_blank" rel="noopener noreferrer">
+
+            <h3>Calculator</h3>
+
+            <p>
+                A simple calculator website for performing
+                basic mathematical operations.
+            </p>
+
+            <span>View Live Project ↗</span>
+        </a>
+
+        <a class="project-card"
+           href="https://madical-stock-00900.netlify.app/"
+           target="_blank" rel="noopener noreferrer">
+
+            <h3>Cafe Management System</h3>
+
+            <p>
+                A smiple web application for managing the stock of 
+                a medical store. It allows users to add, update, and delete
+            </p>
+
+            <span>View Live Project ↗</span>
+        </a>
+
+        <a class="project-card"
+           href="https://id-card-generator-00900.netlify.app/"
+           target="_blank" rel="noopener noreferrer">
+
+            <h3>Student ID Card Generator</h3>
+
+            <p>
+                A web application for entering student details
+                and generating digital student identity cards.
+            </p>
+
+            <span>View Live Project ↗</span>
+        </a>
+
+    </div>
+</section>
+
+<!-- EDUCATION -->
+
+<section class="education" id="education">
+
+    <h2 class="title">Education</h2>
+
+    <p><b>Degree:</b> Bachelor of Technology (B.Tech)</p>
+    <p><b>Branch:</b> Computer Science Engineering (CSE)</p>
+    <p><b>College:</b> SR Group of Institutions</p>
+    <p><b>Year:</b> 2nd Year</p>
+    <p><b>Status:</b> Currently Pursuing</p>
+
+</section>
+
+<!-- CONTACT -->
+
+<section class="contact" id="contact">
+
+    <h2 class="title">Contact Me</h2>
+
+    <p>
+        Thank you for visiting my portfolio!
+        For projects, collaboration or opportunities,
+        feel free to contact me.
+    </p>
+
+    <p>
+        <b>Email:</b>
+        <a href="mailto:shradhashukla6299@gmail.com">
+            shradhashukla6299@gmail.com
+        </a>
+    </p>
+
+    <p>
+        <b>LinkedIn:</b>
+        <a href="https://www.linkedin.com/in/shradha-s-105678451"
+           target="_blank" rel="noopener noreferrer">
+            Shradha Shukla LinkedIn ↗
+        </a>
+    </p>
+
+    <p>
+        <b>GitHub:</b>
+        <a href="https://github.com/shradhashukla"
+           target="_blank" rel="noopener noreferrer">
+            github.com/shradhashukla ↗
+        </a>
+    </p>
+
+    <a href="mailto:shradhashukla6299@gmail.com"
+       class="email-btn">
+        ✉ Send Email
+    </a>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+    <p>Designed &amp; Developed by Shradha Shukla</p>
+
+    <p>© 2026 Shradha Shukla. All Rights Reserved.</p>
+
+</footer>
+
+<!-- JAVASCRIPT -->
+
+<script>
+
+function toggleMenu() {
+    document.getElementById("navbar").classList.toggle("active");
+}
+
+document.querySelectorAll("#navbar a").forEach(link => {
+
+    link.addEventListener("click", () => {
+        document.getElementById("navbar").classList.remove("active");
+    });
+
+});
+
+</script>
+
+</body>
+</html>
